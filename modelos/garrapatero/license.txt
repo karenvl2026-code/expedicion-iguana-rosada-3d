@@ -1,0 +1,11 @@
+Model Information:
+* title:	El Garrapatero 3D, Isla Santa Cruz - Galápagos
+* source:	https://sketchfab.com/3d-models/el-garrapatero-3d-isla-santa-cruz-galapagos-d39fb74187bc4c949a01419bf7aee2ea
+* author:	robertonappe (https://sketchfab.com/robertonappe)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "El Garrapatero 3D, Isla Santa Cruz - Galápagos" (https://sketchfab.com/3d-models/el-garrapatero-3d-isla-santa-cruz-galapagos-d39fb74187bc4c949a01419bf7aee2ea) by robertonappe (https://sketchfab.com/robertonappe) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
